@@ -1,0 +1,16 @@
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "Simple To-Do CLI application with JSON storage"
+authors = [
+    { name = "Tamerlan" }
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+todo = "todo.cli:main"

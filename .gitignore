@@ -1,0 +1,15 @@
+# Python
+pycache/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Editor
+.vscode/
+
+# Project data
+tasks.json
+
+# pytest cache
+.pytest_cache/
