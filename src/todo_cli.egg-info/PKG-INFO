@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: todo-cli
+Version: 0.1.0
+Summary: Simple To-Do CLI application with JSON storage
+Author: Tamerlan
+Requires-Python: >=3.9

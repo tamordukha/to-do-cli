@@ -46,7 +46,7 @@ def handle_remove(args):
     tasks = load_tasks()
     for task in tasks:
         if task['id']==args.id:
-            tasks.remove(task.__dict__)
+            tasks.remove(task)
             save_tasks(tasks)
             print('the task is deleted')
             return
@@ -94,8 +94,8 @@ def build_parser():
 
 # CLI 
 def main():
-    parser = build_parser()         # создаём объект parser со всеми командами
-    args = parser.parse_args()      # читаем то, что пользователь ввёл в терминале
+    parser = build_parser()         
+    args = parser.parse_args()      
 
     if args.command == "add":
         return handle_add(args)
